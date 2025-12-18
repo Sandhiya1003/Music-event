@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="https://cdn5.vectorstock.com/i/1000x1000/87/34/music-festival-event-logo-icon-brand-identity-vector-44548734.jpg">
+  <title>Music Festival 2025</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .video-banner {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .video-banner video {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
+    }
+    .video-overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+    }
+    .lead{
+      color: black;
+    }
+    .display-4{
+      color: black;
+    }
+
+    /* Card Container */
+.artist-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Image Wrapper */
+.card-img-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Card Image */
+.card-img-top {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Card Body */
+.card-body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+/* Hover Effects */
+.artist-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.artist-card:hover .card-img-top {
+  transform: scale(1.1);
+}
+
+.artist-card:hover .card-body {
+  transform: translateY(0);
+}
+/* Initial state: no transformation */
+.hover-effect {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.col-4:hover{
+  transform: scale(1.1);
+}
+.col-md-4:hover{
+  transform: scale(1.1);
+}
+
+
+/* Hover state: scale up and add shadow */
+.hover-effect:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <!-- Logo as an image inside navbar-brand -->
+    <a class="navbar-brand" href="#">
+      <img src="https://www.svgrepo.com/show/530521/music.svg" alt="Music Fest 2025 Logo" height="40">
+    <div> San Event</div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navMenu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="artists.html">Artists</a></li>
+        <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+        <li class="nav-item"><a class="nav-link" href="tickets.html">Tickets</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a href="#" class="btn btn-warning ms-3" data-bs-toggle="modal" data-bs-target="#ticketModal">
+        Buy Ticket
+      </a>
+      
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <header class="video-banner">
+    <video autoplay muted loop>
+      <source src="https://cdn.pixabay.com/video/2015/12/11/1630-148614385_large.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay">
+      <h1 class="display-4 fw-bold">Night Live Festival</h1>
+      <p class="lead">Dec 10–12, 2025 • Coimbatore, Tamil Nadu</p>
+      <a href="#about" class="btn btn-lg btn-warning">Learn More</a>
+    </div>
+  </header>
+
+  <main class="mt-5 pt-5">
+
+    <!-- Countdown -->
+  <section id="countdown-section" class="bg-dark text-white text-center py-5">
+  <h2 class="mb-3">⏳ Countdown to Festival</h2>
+  <div id="countdown" class="fs-3 fw-bold">00:00:00</div>
+</section>
+
+
+    <!-- About -->
+  <section id="about" class="container py-5">
+  <div class="row align-items-center gx-5">
+    <!-- Image Column -->
+    <div class="col-md-6">
+      <img src="https://media.istockphoto.com/id/1806011581/photo/overjoyed-happy-young-people-dancing-jumping-and-singing-during-concert-of-favorite-group.jpg?s=612x612&w=0&k=20&c=cMFdhX403-yKneupEN-VWSfFdy6UWf1H0zqo6QBChP4=" class="img-fluid rounded-3 shadow-lg" alt="Festival Image">
+    </div>
+    <!-- Text Column -->
+    <div class="col-md-6">
+      <h2 class="display-5 fw-bold text-primary mb-3">About Festival 2025</h2>
+      <p class="lead mb-4">
+        Experience the magic of live music like never before. Festival 2025 brings together top artists, vibrant performances, and an unforgettable atmosphere. Join us for a celebration of sound, culture, and community.
+      </p>
+      <p>
+        From electrifying DJ sets to soulful acoustic sessions, our lineup offers something for every music lover. Don't miss out on the event of the year—get your tickets now and be part of the excitement!
+      </p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Artists -->
+<section id="artists" class="bg-light py-5">
+  <div class="container">
+    <h2 class="mb-4 text-center">Meet the Artists</h2>
+    <div class="row g-4">
+      <!-- Artist Card 1 -->
+      <div class="col-md-4">
+        <div class="card artist-card">
+          <div class="card-img-wrapper">
+            <img src="https://d2c0db5b8fb27c1c9887-9b32efc83a6b298bb22e7a1df0837426.ssl.cf2.rackcdn.com/12949221-anirudh-yello-1800x1200.jpeg" class="card-img-top" alt="Artist Name">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Anirudh</h5>
+            <p class="card-text">Film Score,Independent music</p>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card artist-card">
+          <div class="card-img-wrapper">
+            <img src="https://th-i.thgim.com/public/incoming/7e6z7p/article68633687.ece/alternates/FREE_1200/DSC_5168.JPG" class="card-img-top" alt="Artist Name">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Hip Hop Thamizha</h5>
+            <p class="card-text">A fusion of Tamil music and hip hop</p>
+          </div>
+        </div>
+      </div>
+
+       <div class="col-md-4">
+        <div class="card artist-card">
+          <div class="card-img-wrapper">
+            <img src="https://apicms.thestar.com.my/uploads/images/2024/12/08/3058540.jpg" class="card-img-top" alt="Artist Name">
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">G.V Prakash</h5>
+            <p class="card-text">Indian musical composer and playback singer</p>
+          </div>
+        </div>
+      </div>
+      <!-- Repeat for other artist cards -->
+    </div>
+  </div>
+</section>
+
+
+    <!-- Schedule -->
+    <section id="schedule" class="container py-5">
+      <h2 class="mb-4 text-center">Event Schedule</h2>
+      <div class="row text-center">
+        <div class="col-md-4">
+          <h5>Day 1 • Dec 10</h5>
+          <ul class="list-unstyled">
+            <li><strong>5:00 PM</strong> — Opening Ceremony, Anirudh Performance</li>
+            
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Day 2 • Dec 11</h5>
+          <ul class="list-unstyled">
+            <li><strong>6:30 PM</strong> — Hip Hop Thamizha, Dance Battles</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Day 3 • Dec 12</h5>
+          <ul class="list-unstyled">
+            
+            <li><strong>6:00 PM</strong> — GV Prakash, Closing Ceremony</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+ <section id="pricing" class="py-5">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-5 text-danger">🎟 Tickets</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card shadow">
+              <div class="card-body">
+                <h5 class="card-title">Basic</h5>
+                <p class="card-text">Rs.3000 - 1 Day Pass</p>
+                <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card shadow">
+              <div class="card-body">
+                <h5 class="card-title">Standard</h5>
+                <p class="card-text">Rs.8000 - 3 Day Pass</p>
+                <a href="#" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Now</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card shadow">
+              <div class="card-body">
+                <h5 class="card-title">VIP</h5>
+                <p class="card-text">Rs.12000 - 3 Day Pass + Backstage</p>
+                <a href="#" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#ticketModal">Buy Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <br>
+    <br>
+
+    <!-- Sponsors -->
+    <section class=" mt-5 py-5 text-center">
+      <h2 class="mb-4">🎤 Our Sponsors</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-4 col-md-2"><img src="https://gighub.club/mediafiles/cache/b2/ef/b2ef584a900f6dff5d33a501ecfcd76c.webp" class="img-fluid" alt="Sponsor 1"></div>
+        <div class="col-4 col-md-2"><img src="https://gighub.club/mediafiles/cache/0a/51/0a51a7c7147687c19a68850ff25e00e4.webp" class="img-fluid" alt="Sponsor 2"></div>
+        <div class="col-4 col-md-2"><img src="https://gighub.club/mediafiles/cache/1f/4d/1f4d7ea2327dbdbbc4b281ae4895be20.webp" class="img-fluid" alt="Sponsor 3"></div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <!-- <section class="bg-light py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center">📸 Festival Highlights</h2>
+        <div id="galleryCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="highlight1.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="highlight2.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="highlight3.jpg" class="d-block w-100" alt="...">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </section> -->
+
+
+       <section id="videos" class="py-5 bg-white text-dark">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold text-warning">🎬 Festival Highlights</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="ratio ratio-16x9 shadow rounded">
+              <iframe src="https://www.youtube.com/embed/ScMzIvxBSi4" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <h5 class="mt-3 text-center">Official Festival Trailer</h5>
+          </div>
+          <div class="col-md-6">
+            <div class="ratio ratio-16x9 shadow rounded">
+              <iframe src="https://www.youtube.com/embed/ysz5S6PUM-U" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <h5 class="mt-3 text-center">Artist Line-up Sneak Peek</h5>
+          </div>
+        </div>
+      </div>
+    <!-- Testimonials -->
+  <section class="py-5">
+  <div class="container">
+    <h2 class="mb-4 text-center">🗣 What People Say</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm hover-effect">
+          <p>"The best music festival I’ve ever been to! The vibe was amazing!"</p>
+          <h6>- John D.</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm hover-effect">
+          <p>"Loved the artists lineup. Definitely coming again next year."</p>
+          <h6>- Priya S.</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3 shadow-sm hover-effect">
+          <p>"Great organization, great music, great crowd. Perfect!"</p>
+          <h6>- Alex R.</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="container py-5">
+      <h2 class="mb-4 text-center">Get In Touch</h2>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <form>
+            <div class="mb-3">
+              <input type="text" name="name" class="form-control" placeholder="Full Name">
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email Address">
+            </div>
+            
+            <div class="mb-3">
+              <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-warning">Send Message</button>
+          </form>
+        </div>
+        <div class="col-md-6">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://maps.google.com/maps?q=Coimbatore&t=&z=13&ie=UTF8&iwloc=&output=embed" frameborder="0" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+<footer class="bg-dark text-light py-3 text-center">
+  <div class="container">
+    <div class="row align-items-center mb-2">
+      <div class="col">
+        <a href="tel:+6383157300" class="text-light" style="text-decoration: none;">📞 6383157300</a>
+      </div>
+      <div class="col">
+        <a href="mailto:yourmail@gmail.com" class="text-light" style="text-decoration: none;">📧 sandhiya@gmail.com</a>
+      </div>
+      <div class="col">
+        <a href="geo:0,0?q=Your+Address" class="text-light" style="text-decoration: none;">📍 Coimbatore</a>
+      </div>
+    </div>
+    &copy; 2025 Music Festival. All rights reserved.
+  </div>
+</footer>
+
+
+
+
+  <!-- Floating Buy Ticket -->
+  <a href="#" class="btn btn-warning position-fixed bottom-0 end-0 m-4 fw-bold shadow"
+     data-bs-toggle="modal" data-bs-target="#ticketModal">
+     🎟 Buy Ticket
+  </a>
+
+  <!-- Ticket Modal -->
+ <div class="modal fade" id="ticketModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Buy Your Ticket</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form action="index" method="post" id="ticketForm">
+            <input type="text" name="name" class="form-control my-2" placeholder="Full Name" id="buyerName" required>
+            <input type="email" name="email" class="form-control my-2" placeholder="Email Address" id="buyerEmail" required>
+            
+            <label class="fw-bold mt-2">Ticket Type</label>
+            <select class="form-select my-2" name="amt" id="ticketType" required>
+              <option value="Basic" data-price="3000">Basic Rs.3000</option>
+              <option value="Standard" data-price="8000">Standard Rs.8000</option>
+              <option value="VIP" data-price="12000">VIP Rs.12000</option>
+            </select>
+            
+            <input type="number" name="quantity" class="form-control my-2" placeholder="Quantity" id="ticketQty" min="1" value="1" required>
+            <button type="submit" class="btn btn-warning w-100 fw-bold mt-2">Generate Invoice</button>
+          </form>
+          
+          <!-- Invoice Display -->
+          <div id="invoice" class="mt-4 p-3 border d-none">
+            <h5 class="fw-bold text-center">🎫 Your Ticket Invoice</h5>
+            <p><strong>Name:</strong> <span id="invName"></span></p>
+            <p><strong>Email:</strong> <span id="invEmail"></span></p>
+            <p><strong>Ticket Type:</strong> <span id="invType"></span></p>
+            <p><strong>Quantity:</strong> <span id="invQty"></span></p>
+            <p><strong>Total:</strong> Rs.<span id="invTotal"></span></p>
+            <p class="text-success fw-bold text-center">✅ Thank you! Your ticket is booked.</p>
+            
+             <button id="downloadPDF" class="btn btn-warning w-100 fw-bold mt-2">⬇ Download Invoice (PDF)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+    // Countdown Script
+    const eventDate = new Date("Dec 10, 2025 17:00:00").getTime();
+    const timer = setInterval(function(){
+      const now = new Date().getTime();
+      const diff = eventDate - now;
+
+      if(diff <= 0){
+        clearInterval(timer);
+        document.getElementById("countdown").innerHTML = "🎉 The Festival Has Started!";
+      } else {
+        const days = Math.floor(diff / (1000*60*60*24));
+        const hours = Math.floor((diff % (1000*60*60*24))/(1000*60*60));
+        const minutes = Math.floor((diff % (1000*60*60))/(1000*60));
+        const seconds = Math.floor((diff % (1000*60))/1000);
+        document.getElementById("countdown").innerHTML = 
+          `${days}d ${hours}h ${minutes}m ${seconds}s`;
+      }
+    }, 1000);
+
+
+
+     const ticketForm = document.getElementById("ticketForm");
+    ticketForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("buyerName").value;
+      const email = document.getElementById("buyerEmail").value;
+      const ticketTypeSelect = document.getElementById("ticketType");
+      const type = ticketTypeSelect.value;
+      const price = parseInt(ticketTypeSelect.selectedOptions[0].dataset.price);
+      const qty = parseInt(document.getElementById("ticketQty").value);
+      const total = price * qty;
+
+      document.getElementById("invName").innerText = name;
+      document.getElementById("invEmail").innerText = email;
+      document.getElementById("invType").innerText = type;
+      document.getElementById("invQty").innerText = qty;
+      document.getElementById("invTotal").innerText = total;
+
+      document.getElementById("invoice").classList.remove("d-none");
+      ticketForm.reset();
+    });
+    
+    document.getElementById("downloadPDF").addEventListener("click", function () {
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+
+        const name = document.getElementById("invName").innerText;
+        const email = document.getElementById("invEmail").innerText;
+        const type = document.getElementById("invType").innerText;
+        const qty = document.getElementById("invQty").innerText;
+        const total = document.getElementById("invTotal").innerText;
+
+        doc.setFontSize(18);
+        doc.text(" Music Festival 2025 - Ticket Invoice", 20, 20);
+
+        doc.setFontSize(12);
+        doc.text(`Name: ${name}`, 20, 40);
+        doc.text(`Email: ${email}`, 20, 50);
+        doc.text(`Ticket Type: ${type}`, 20, 60);
+        doc.text(`Quantity: ${qty}`, 20, 70);
+        doc.text(`Total: Rs.${total}`, 20, 80);
+
+        doc.text("Thank you for booking with us!", 20, 100);
+
+        // Save PDF
+        doc.save(`Invoice_${name}.pdf`);
+      });
+  </script>
+
+</body>
+</html>
