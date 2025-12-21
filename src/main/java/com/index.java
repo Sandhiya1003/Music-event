@@ -44,7 +44,7 @@ public class index extends HttpServlet {
 	    String email = request.getParameter("email");
 	    String ticketType = request.getParameter("amt");
 	    int quantity = Integer.parseInt(request.getParameter("quantity"));
-	    int totalAmt = Integer.parseInt(request.getParameter("total_amt"));
+	      int totalAmt = Integer.parseInt(request.getParameter("total_amt"));
 
 	    try {
 	        String sql = "INSERT INTO music(name,email,ticket_type,quantity,total_amt) VALUES (?,?,?,?,?)";
