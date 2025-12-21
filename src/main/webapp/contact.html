@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta charset="UTF-8">
+ <link rel="icon" href="https://cdn5.vectorstock.com/i/1000x1000/87/34/music-festival-event-logo-icon-brand-identity-vector-44548734.jpg">
+  <title>Music Festival 2025</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <!-- Logo as an image inside navbar-brand -->
+    <a class="navbar-brand" href="#">
+      <img src="https://www.svgrepo.com/show/530521/music.svg" alt="Music Fest 2025 Logo" height="40">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="navMenu" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="new1.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="artists.html">Artists</a></li>
+        <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+        <li class="nav-item"><a class="nav-link" href="tickets.html">Tickets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a href="#" class="btn btn-warning ms-3" data-bs-toggle="modal" data-bs-target="#ticketModal">
+        Buy Ticket
+      </a>
+    </div>
+  </div>
+</nav>
+<br>
+<br>
+<br>
+<br>
+<!-- Countdown -->
+  <section id="countdown-section" class="bg-dark text-white text-center py-5">
+  <h2 class="mb-3">⏳ Countdown to Festival</h2>
+  <div id="countdown" class="fs-3 fw-bold">00:00:00</div>
+</section>
+
+ <section id="contact" class="container py-5">
+      <h2 class="mb-4 text-center">Get In Touch</h2>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Full Name">
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email Address">
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-warning">Send Message</button>
+          </form>
+        </div>
+        <div class="col-md-6">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://maps.google.com/maps?q=Coimbatore&t=&z=13&ie=UTF8&iwloc=&output=embed" frameborder="0" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+<a href="#" class="btn btn-warning position-fixed bottom-0 end-0 m-4 fw-bold shadow"
+     data-bs-toggle="modal" data-bs-target="#ticketModal">
+     🎟 Buy Ticket
+  </a>
+
+  <!-- Ticket Modal -->
+ <div class="modal fade" id="ticketModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Buy Your Ticket</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="ticketForm">
+            <input type="text" class="form-control my-2" placeholder="Full Name" id="buyerName" required>
+            <input type="email" class="form-control my-2" placeholder="Email Address" id="buyerEmail" required>
+            
+            <label class="fw-bold mt-2">Ticket Type</label>
+            <select class="form-select my-2" id="ticketType" required>
+              <option value="Basic" data-price="3000">Basic Rs.3000</option>
+              <option value="Standard" data-price="8000">Standard Rs.8000</option>
+              <option value="VIP" data-price="12000">VIP Rs.12000</option>
+            </select>
+            
+            <input type="number" class="form-control my-2" placeholder="Quantity" id="ticketQty" min="1" value="1" required>
+            <button type="submit" class="btn btn-warning w-100 fw-bold mt-2">Generate Invoice</button>
+          </form>
+          
+          <!-- Invoice Display -->
+          <div id="invoice" class="mt-4 p-3 border d-none">
+            <h5 class="fw-bold text-center">🎫 Your Ticket Invoice</h5>
+            <p><strong>Name:</strong> <span id="invName"></span></p>
+            <p><strong>Email:</strong> <span id="invEmail"></span></p>
+            <p><strong>Ticket Type:</strong> <span id="invType"></span></p>
+            <p><strong>Quantity:</strong> <span id="invQty"></span></p>
+            <p><strong>Total:</strong> Rs.<span id="invTotal"></span></p>
+            <p class="text-success fw-bold text-center">✅ Thank you! Your ticket is booked.</p>
+            
+            <button id="downloadPDF" class="btn btn-warning w-100 fw-bold mt-2">⬇ Download Invoice (PDF)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Footer -->
+<footer class="bg-dark text-light py-3 text-center">
+  <div class="container">
+    <div class="row align-items-center mb-2">
+      <div class="col">
+        <a href="tel:+6383157300" class="text-light" style="text-decoration: none;">📞 6383157300</a>
+      </div>
+      <div class="col">
+        <a href="mailto:yourmail@gmail.com" class="text-light" style="text-decoration: none;">📧 sandhiya@gmail.com</a>
+      </div>
+      <div class="col">
+        <a href="geo:0,0?q=Your+Address" class="text-light" style="text-decoration: none;">📍 Coimbatore</a>
+      </div>
+    </div>
+    &copy; 2025 Music Festival. All rights reserved.
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+  const eventDate = new Date("Dec 10, 2025 17:00:00").getTime();
+  const timer = setInterval(function(){
+    const now = new Date().getTime();
+    const diff = eventDate - now;
+
+    if(diff <= 0){
+      clearInterval(timer);
+      document.getElementById("countdown").innerHTML = "🎉 The Festival Has Started!";
+    } else {
+      const days = Math.floor(diff / (1000*60*60*24));
+      const hours = Math.floor((diff % (1000*60*60*24))/(1000*60*60));
+      const minutes = Math.floor((diff % (1000*60*60))/(1000*60));
+      const seconds = Math.floor((diff % (1000*60))/1000);
+      document.getElementById("countdown").innerHTML = 
+        `${days}d ${hours}h ${minutes}m ${seconds}s`;
+    }
+  }, 1000);
+  const ticketForm = document.getElementById("ticketForm");
+  ticketForm.addEventListener("submit", function(e) {
+    e.preventDefault();
+    const name = document.getElementById("buyerName").value;
+    const email = document.getElementById("buyerEmail").value;
+    const ticketTypeSelect = document.getElementById("ticketType");
+    const type = ticketTypeSelect.value;
+    const price = parseInt(ticketTypeSelect.selectedOptions[0].dataset.price);
+    const qty = parseInt(document.getElementById("ticketQty").value);
+    const total = price * qty;
+
+    document.getElementById("invName").innerText = name;
+    document.getElementById("invEmail").innerText = email;
+    document.getElementById("invType").innerText = type;
+    document.getElementById("invQty").innerText = qty;
+    document.getElementById("invTotal").innerText = total;
+
+    document.getElementById("invoice").classList.remove("d-none");
+    ticketForm.reset();
+  });
+  
+  document.getElementById("downloadPDF").addEventListener("click", function () {
+	    const { jsPDF } = window.jspdf;
+	    const doc = new jsPDF();
+
+	    const name = document.getElementById("invName").innerText;
+	    const email = document.getElementById("invEmail").innerText;
+	    const type = document.getElementById("invType").innerText;
+	    const qty = document.getElementById("invQty").innerText;
+	    const total = document.getElementById("invTotal").innerText;
+
+	    doc.setFontSize(18);
+	    doc.text(" Music Festival 2025 - Ticket Invoice", 20, 20);
+
+	    doc.setFontSize(12);
+	    doc.text(`Name: ${name}`, 20, 40);
+	    doc.text(`Email: ${email}`, 20, 50);
+	    doc.text(`Ticket Type: ${type}`, 20, 60);
+	    doc.text(`Quantity: ${qty}`, 20, 70);
+	    doc.text(`Total: Rs.${total}`, 20, 80);
+
+	    doc.text("Thank you for booking with us!", 20, 100);
+
+	    // Save PDF
+	    doc.save(`Invoice_${name}.pdf`);
+	  });
+  </script>
+</body>
+</html>
