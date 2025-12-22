@@ -1,3 +1,4 @@
+
 package com;
 
 import jakarta.servlet.RequestDispatcher;
@@ -36,37 +37,34 @@ public class index extends HttpServlet {
 	/**
 	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
 	 */
-	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		// TODO Auto-generated method stub
-		doGet(request, response);
-		String name = request.getParameter("name");
-		System.out.println(name);
-		String e = request.getParameter("email");
-		System.out.println(e);
-		String a = request.getParameter("amt");
-		System.out.println(a);
-		String q = request.getParameter("quantity");
-		System.out.println(q);
-		PreparedStatement ps;
-		ResultSet rs;
+	protected void doPost(HttpServletRequest request, HttpServletResponse response)
+	        throws ServletException, IOException {
 
-		try {
-			String query = "insert into music (name,email,amt,quantity) values(?,?,?,?)";
-			ps=connection.getConnection().prepareStatement(query);
-			ps.setString(1, name);
-			ps.setString(2, e);
-			ps.setString(3, a);
-			ps.setString(4, q);
-			
-			if(ps.executeUpdate()>0) {
-				response.sendRedirect("new1.html?msg=new1");
-				RequestDispatcher rd =request.getRequestDispatcher("new1.html");
-				rd.include(request,response);
-			}
-			
-		}catch(Exception ex) {
-			System.out.println(ex);
-		}
+	    String name = request.getParameter("name");
+	    String email = request.getParameter("email");
+	    String ticketType = request.getParameter("amt");
+	    int quantity = Integer.parseInt(request.getParameter("quantity"));
+	      int totalAmt = Integer.parseInt(request.getParameter("total_amt"));
+
+	    try {
+	        String sql = "INSERT INTO music(name,email,ticket_type,quantity,total_amt) VALUES (?,?,?,?,?)";
+	        PreparedStatement ps = connection.getConnection().prepareStatement(sql);
+
+	        ps.setString(1, name);
+	        ps.setString(2, email);
+	        ps.setString(3, ticketType);
+	        ps.setInt(4, quantity);
+	        ps.setInt(5, totalAmt);
+
+	        ps.executeUpdate();
+
+	        response.sendRedirect("new1.html?msg=success");
+
+	    } catch (Exception e) {
+	        e.printStackTrace();
+	    }
 	}
+
+
 
 }
