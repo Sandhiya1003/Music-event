@@ -139,7 +139,7 @@
     </video>
     <div class="video-overlay">
       <h1 class="display-4 fw-bold">Night Live Festival</h1>
-      <p class="lead">Dec 10–12, 2025 • Coimbatore, Tamil Nadu</p>
+      <p class="lead">Dec 26–28, 2025 • Coimbatore, Tamil Nadu</p>
       <a href="#about" class="btn btn-lg btn-warning">Learn More</a>
     </div>
   </header>
@@ -226,20 +226,20 @@
       <h2 class="mb-4 text-center">Event Schedule</h2>
       <div class="row text-center">
         <div class="col-md-4">
-          <h5>Day 1 • Dec 10</h5>
+          <h5>Day 1 • Dec 26</h5>
           <ul class="list-unstyled">
             <li><strong>5:00 PM</strong> — Opening Ceremony, Anirudh Performance</li>
             
           </ul>
         </div>
         <div class="col-md-4">
-          <h5>Day 2 • Dec 11</h5>
+          <h5>Day 2 • Dec 27</h5>
           <ul class="list-unstyled">
             <li><strong>6:30 PM</strong> — Hip Hop Thamizha, Dance Battles</li>
           </ul>
         </div>
         <div class="col-md-4">
-          <h5>Day 3 • Dec 12</h5>
+          <h5>Day 3 • Dec 28</h5>
           <ul class="list-unstyled">
             
             <li><strong>6:00 PM</strong> — GV Prakash, Closing Ceremony</li>
@@ -446,6 +446,8 @@
             </select>
             
             <input type="number" name="quantity" class="form-control my-2" placeholder="Quantity" id="ticketQty" min="1" value="1" required>
+            <input type="hidden" name="total_amt" id="totalAmt">
+            
             <button type="submit" class="btn btn-warning w-100 fw-bold mt-2">Generate Invoice</button>
           </form>
           
@@ -471,7 +473,8 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <script>
     // Countdown Script
-    const eventDate = new Date("Dec 10, 2025 17:00:00").getTime();
+    const eventDate = new Date("Dec 26, 2025 17:00:00").getTime();
+
     const timer = setInterval(function(){
       const now = new Date().getTime();
       const diff = eventDate - now;
@@ -493,7 +496,7 @@
 
      const ticketForm = document.getElementById("ticketForm");
     ticketForm.addEventListener("submit", function(e) {
-      e.preventDefault();
+      //e.preventDefault();
       const name = document.getElementById("buyerName").value;
       const email = document.getElementById("buyerEmail").value;
       const ticketTypeSelect = document.getElementById("ticketType");
@@ -501,6 +504,7 @@
       const price = parseInt(ticketTypeSelect.selectedOptions[0].dataset.price);
       const qty = parseInt(document.getElementById("ticketQty").value);
       const total = price * qty;
+      document.getElementById("totalAmt").value = total;
 
       document.getElementById("invName").innerText = name;
       document.getElementById("invEmail").innerText = email;
@@ -509,7 +513,7 @@
       document.getElementById("invTotal").innerText = total;
 
       document.getElementById("invoice").classList.remove("d-none");
-      ticketForm.reset();
+      //ticketForm.reset();
     });
     
     document.getElementById("downloadPDF").addEventListener("click", function () {
